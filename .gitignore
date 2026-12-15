@@ -1,0 +1,52 @@
+# ===================================
+# Fruity-ger Aero - .gitignore
+# ===================================
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Ren'Py temporary and cache files
+*.rpyc
+*.rpymc
+*.pyc
+__pycache__/
+.cache/
+
+# Ren'Py development files
+*.bak
+*.tmp
+*.log
+errors.txt
+traceback.txt
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Git temporary files
+*.orig
+*.rej
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Build artifacts (desktop distributions only)
+*.dmg
+*.exe
+*.app
+*.zip
+
+# ===================================
+# End of file
+# ===================================
